@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inoculation of Wrath | Ali Abdullah</title>
+<meta name="description" content="Inoculation of Wrath, a dark fantasy action RPG in Unreal Engine 5. A look at its first level, Castle Valley.">
+<meta property="og:title" content="Inoculation of Wrath">
+<meta property="og:description" content="A dark fantasy action RPG in Unreal Engine 5. A look at its first level, Castle Valley.">
+<meta property="og:image" content="https://alien755.github.io/portfolio/img/castle-valley-poster.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&family=Marcellus&display=swap">
+<link rel="stylesheet" href="styles.css?v=6">
+</head>
+<body>
+
+<header class="site-head">
+  <a class="brand" href="index.html">Ali Abdullah</a>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="wrath.html" aria-current="page">Inoculation of Wrath</a>
+    <a href="vfx.html">VFX</a>
+    <a href="level-design.html">Level design</a>
+    <a href="programming.html">Programming</a>
+  </nav>
+</header>
+
+<section class="stage inner">
+  <video class="stage-clip" autoplay muted loop playsinline preload="auto" poster="img/castle-valley-poster.jpg" aria-hidden="true">
+    <source src="video/castle-valley-opening.mp4" type="video/mp4">
+  </video>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="stage-body">
+    <div class="stage-name">
+      <span class="label">In development</span>
+      <h1>Inoculation of Wrath</h1>
+      <p class="role">A dark fantasy action RPG about a farmer, a burned village and the castle above it.</p>
+    </div>
+    <button class="watch" type="button" id="watch">Watch Castle Valley <span>0:34</span></button>
+  </div>
+</section>
+
+<dialog class="theatre cinema" id="theatre" aria-label="Castle Valley video">
+  <button class="shut" type="button" id="shut">Close</button>
+  <video controls playsinline preload="none" poster="img/castle-valley-poster.jpg">
+    <source src="video/castle-valley.mp4" type="video/mp4">
+  </video>
+</dialog>
+
+<main class="page">
+
+  <section class="block">
+    <div class="head">
+      <span class="label">The level</span>
+      <h2>Castle Valley</h2>
+      <p>One valley, one night. The player wakes between burning farms, goes through the gate into the village, and works his way up to the castle.</p>
+      <p>I lead the team and design the game. I also worked on its code and most of its systems, from the player to the enemy AI and the bosses. In this level I did the world building, the environment, the effects and the mood.</p>
+    </div>
+    <figure class="still">
+      <div class="frame scope"><img src="img/wrath-farmer.jpg" alt="The farmer stands in a field with his back to us, facing a stone farmhouse with its roof on fire." style="object-position: 50% 62%"></div>
+      <figcaption><b>The farmsteads</b>Where the game begins</figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Game Designer &amp; Team Lead</dd></div>
+      <div><dt>Team</dt><dd>Two developers</dd></div>
+      <div><dt>Engine</dt><dd>Unreal Engine 5</dd></div>
+      <div><dt>Status</dt><dd>In development</dd></div>
+    </dl>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <span class="label">Light and weather</span>
+      <h2>Fire shows the way</h2>
+      <p>The valley is dark, so the fires do the guiding. The bell tower burns above the roofs and can be seen from the first field.</p>
+    </div>
+    <div class="pair">
+      <figure class="still">
+        <div class="frame wide"><img src="img/wrath-gate.jpg" alt="A heavy timber gate in a wall of sharpened stakes, mist on the road, fires behind."></div>
+        <figcaption>The valley gate</figcaption>
+      </figure>
+      <figure class="still">
+        <div class="frame wide"><img src="img/wrath-roofs.jpg" alt="Dark cottages at night with a burning roof glowing between them."></div>
+        <figcaption>The village</figcaption>
+      </figure>
+      <figure class="still">
+        <div class="frame wide"><img src="img/wrath-fire.jpg" alt="A cottage roof in flames, its light mirrored on the wet ground." style="object-position: 30% 50%"></div>
+        <figcaption>Rain and firelight</figcaption>
+      </figure>
+      <figure class="still">
+        <div class="frame wide"><img src="img/wrath-lake.jpg" alt="A lake under a bare hill at night, the castle's outline on top."></div>
+        <figcaption>Below the castle</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <span class="label">The map</span>
+      <h2>It opens as he walks</h2>
+      <p>The in-game map is a plan of the valley on burnt paper, traced from the level itself. Land he has not reached yet is still char, and each area opens up once he walks into it.</p>
+    </div>
+    <figure class="still">
+      <div class="frame whole"><img src="img/wrath-map.jpg?v=2" alt="The in-game map: a burnt sheet with an outline plan of the village, its roofs in red, and places marked with icons, such as The Valley Gate, The Church and The Devil's Den."></div>
+      <figcaption><b>In game</b>The village and the roads out of it</figcaption>
+    </figure>
+    <p class="muted">The castle and the church are still blockouts.</p>
+  </section>
+
+  <nav class="next" aria-label="More work">
+    <a href="vfx.html">The transformation &rarr;</a>
+    <a href="programming.html">Gameplay systems &rarr;</a>
+  </nav>
+
+</main>
+
+<script>
+  (function () {
+    // The opening moves quietly behind the title; viewers who ask for less motion get the still instead.
+    var opening = document.querySelector(".stage-clip");
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      opening.removeAttribute("autoplay");
+      opening.pause();
+    }
+
+    // The film opens in its own box and stops when the box is closed.
+    var theatre = document.getElementById("theatre");
+    var clip = theatre.querySelector("video");
+    document.getElementById("watch").addEventListener("click", function () {
+      if (theatre.showModal) { theatre.showModal(); } else { theatre.setAttribute("open", ""); }
+      clip.play();
+    });
+    function shut() { clip.pause(); if (theatre.close) { theatre.close(); } else { theatre.removeAttribute("open"); } }
+    document.getElementById("shut").addEventListener("click", shut);
+    theatre.addEventListener("click", function (event) { if (event.target === theatre) { shut(); } });
+    theatre.addEventListener("close", function () { clip.pause(); });
+  })();
+</script>
+
+<footer class="site-foot">
+  <p>Team project. Models by teammates and from licensed packs. Map icons by Delapouite and Lorc, <a href="https://game-icons.net">game-icons.net</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+</footer>
+
+</body>
+</html>

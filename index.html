@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ali Abdullah Portfolio</title>
-<meta name="description" content="Game Designer. Technical design, VFX and gameplay systems.">
+<meta name="description" content="Game Designer. World building, gameplay systems and VFX.">
 <meta property="og:title" content="Ali Abdullah Portfolio">
-<meta property="og:description" content="Game Designer. Technical design, VFX and gameplay systems.">
+<meta property="og:description" content="Game Designer. World building, gameplay systems and VFX.">
 <meta property="og:image" content="https://alien755.github.io/portfolio/img/hero.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&family=Marcellus&display=swap">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 
 <main>
   <section class="stage">
     <div class="slides" aria-hidden="true">
-      <div class="slide is-on" style="background-image: url(img/home-demon.jpg); background-position: 50% 45%"></div>
+      <div class="slide is-on" style="background-image: url(img/home-wrath.jpg); background-position: 50% 50%"></div>
       <div class="slide"></div>
     </div>
     <div class="scrim" aria-hidden="true"></div>
@@ -29,10 +29,11 @@
     <div class="stage-body">
       <div class="stage-name">
         <h1>Ali Abdullah</h1>
-        <p class="role">Game Designer. Technical design, VFX and gameplay systems.</p>
-        <p class="now" id="now"><b>3D Melee RPG</b> &nbsp;VFX</p>
+        <p class="role">Game Designer. World building, gameplay systems and VFX.</p>
+        <p class="now" id="now"><b>Inoculation of Wrath</b> &nbsp;Castle Valley</p>
       </div>
       <nav class="doors" aria-label="Sections">
+        <a class="door" href="wrath.html"><strong>Inoculation of Wrath</strong><span>A dark fantasy action RPG, in development</span></a>
         <a class="door" href="vfx.html"><strong>VFX</strong><span>Effects driven by gameplay</span></a>
         <a class="door" href="level-design.html"><strong>Level design</strong><span>A playable Fallout 4 mod</span></a>
         <a class="door" href="programming.html"><strong>Programming</strong><span>Gameplay systems</span></a>
@@ -57,8 +58,9 @@
           <li>Level Design</li>
           <li>Quest Design</li>
           <li>Gameplay &amp; Combat Systems</li>
-          <li>Enemy AI Design</li>
-          <li>Worldbuilding</li>
+          <li>Enemies &amp; Bosses</li>
+          <li>World Building</li>
+          <li>Environment &amp; Mood</li>
         </ul>
         <span class="label">Technical</span>
         <ul class="tags">
@@ -88,9 +90,10 @@
 <script>
   (function () {
     var works = [
-      { src: "img/home-demon.jpg", pos: "50% 45%", title: "3D Melee RPG", kind: "VFX" },
+      { src: "img/home-wrath.jpg", pos: "50% 50%", title: "Inoculation of Wrath", kind: "Castle Valley" },
+      { src: "img/home-demon.jpg", pos: "50% 45%", title: "Inoculation of Wrath", kind: "VFX" },
       { src: "img/ld-07.jpg", pos: "50% 45%", title: "Overkill Protocol", kind: "Level design" },
-      { src: "img/hero.jpg", pos: "50% 62%", title: "3D Melee RPG", kind: "VFX" },
+      { src: "img/hero.jpg", pos: "50% 62%", title: "Inoculation of Wrath", kind: "VFX" },
       { src: "img/ld-01.jpg", pos: "50% 52%", title: "Overkill Protocol", kind: "Level design" }
     ];
     var layers = document.querySelectorAll(".slide");

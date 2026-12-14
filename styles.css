@@ -114,7 +114,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
   padding: clamp(20px, 3.5vw, 32px) var(--gutter);
   border-bottom: 1px solid var(--line);
 }
-.brand { font-family: var(--display); font-size: 1.35rem; text-decoration: none; }
+.brand { font-family: var(--display); font-size: 1.35rem; text-decoration: none; display: inline-flex; align-items: center; gap: 12px; }
+.brand img { display: block; width: 27px; height: 34px; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 .site-nav a {
   font-family: var(--label);
@@ -277,6 +278,20 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
 .next a:hover { color: var(--ember); }
 .site-foot { color: var(--muted); font-size: 0.9rem; padding: 0 var(--gutter) 48px; max-width: 1060px; margin-inline: auto; }
 .site-foot p { max-width: 70ch; }
+
+/* The logo on the home page: the shield, the A, then the sword falls into it. Plays once. */
+.crest { display: block; width: clamp(76px, 8vw, 104px); height: auto; margin-bottom: 22px; overflow: visible; }
+.crest-shield { transform-origin: 60px 75px; }
+@media (prefers-reduced-motion: no-preference) {
+  .crest-shield { animation: crest-shield 450ms 400ms ease-out backwards; }
+  .crest-a { animation: crest-a 450ms 750ms cubic-bezier(.2, .8, .3, 1) backwards; }
+  .crest-sword { animation: crest-sword 300ms 1350ms cubic-bezier(.6, 0, 1, .7) backwards; }
+  .crest-all { animation: crest-hit 300ms 1650ms ease-out; }
+}
+@keyframes crest-shield { from { opacity: 0; transform: scale(.94); } }
+@keyframes crest-a { from { opacity: 0; transform: translateY(12px); } }
+@keyframes crest-sword { from { opacity: 0; transform: translateY(-150px); } 15% { opacity: 1; transform: translateY(-125px); } }
+@keyframes crest-hit { 20% { transform: translateY(4px); } 60% { transform: translateY(-1px); } }
 
 @media (max-width: 1000px) {
   .doors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
